@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Construction-Management/static/css/main.eacc8753.css",
+    "main.js": "/Construction-Management/static/js/main.217fcccd.js",
+    "static/js/496.40894ba8.chunk.js": "/Construction-Management/static/js/496.40894ba8.chunk.js",
+    "static/media/bg.jpg": "/Construction-Management/static/media/bg.f57a4f82d2cbcd11d858.jpg",
+    "static/media/construction_bg.jpg": "/Construction-Management/static/media/construction_bg.0f1a731bb9ec83d60c85.jpg",
+    "index.html": "/Construction-Management/index.html",
+    "main.eacc8753.css.map": "/Construction-Management/static/css/main.eacc8753.css.map",
+    "main.217fcccd.js.map": "/Construction-Management/static/js/main.217fcccd.js.map",
+    "496.40894ba8.chunk.js.map": "/Construction-Management/static/js/496.40894ba8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eacc8753.css",
+    "static/js/main.217fcccd.js"
+  ]
+}
