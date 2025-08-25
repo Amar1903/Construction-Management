@@ -1,0 +1,194 @@
+.create-project-button {
+    background-color: #28a745; /* Green background */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .create-project-button:hover {
+    background-color: #218838; /* Darker green on hover */
+  }
+  .table-container {
+    width: 90%;
+    max-height: 500px;
+    overflow-y: auto;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+/* Project Table */
+.project-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Table Headings */
+.project-table th {
+    background-color: rgba(21, 119, 103, 0.5);
+    color: black;
+    font-size: 14px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Table Data */
+.project-table td {
+    font-size: 14px;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    color: black;
+}
+
+/* Hover Effect */
+.project-table tr:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Button Styling */
+.view-button{
+    padding: 8px 12px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+    margin-right: 5px;
+}
+
+/* View Button */
+.view-button {
+    background-color: rgba(21, 119, 103, 0.8);
+    color: white;
+}
+
+.view-button:hover {
+    background-color: rgba(13, 90, 82, 0.9);
+}
+
+.page-content h2{
+    color:black;
+}
+.section-buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+  }
+  
+  .section-buttons button {
+    background-color: #157767;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  
+  .section-buttons button:hover,
+  .section-buttons button.active {
+    background-color: #0d5a52;
+  }
+  
+  .modal-section {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+ 
+  .forms-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Center vertically */
+    width: 100%;
+    padding: 20px;
+  }
+  
+  .projects-form {
+    margin-top: 0%;
+    width: 80%; /* Adjust form width */
+    max-width: 800px; /* Prevent it from getting too wide */
+    background: linear-gradient(to right, #d1fbd0, #fbd1b7);
+    padding: 35px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .form-groups-container {
+    display: flex;
+    grid-template-columns: repeat(2, 1fr); /* Two equal columns */
+    gap: 30px;
+    width: 100%;
+  }
+  
+  .forms-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .form-groups {
+    gap:10;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    padding:3px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50%;
+    text-align: left;
+  }
+  
+  input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 95%;
+  }
+  
+  /* Ensure tables look clean */
+  .entries-table {
+    width: 100%;
+    height:20%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border: black;
+  }
+  
+  .entries-table th{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50%;
+    border: 1px solid black;
+    padding: 6px;
+    text-align: left;
+  }
+  .entries-table td {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40%;
+    border: 1px solid black;
+    padding: 5px;
+    text-align: left;
+  }
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .project-form {
+      width: 90%; /* Take up more width on small screens */
+    }
+    .form-groups-container {
+      grid-template-columns: 1fr; /* Single column on small screens */
+    }
+  }
+  .button-click{
+    font-family: 'Times New Roman', Times, serif;
+    width:30%;
+  }
